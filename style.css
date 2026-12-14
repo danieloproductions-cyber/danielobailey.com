@@ -272,6 +272,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-o
 .writing-card .writing-card-book { font: 15px/1.6 var(--sans); border-top: 1px solid var(--ink); padding-top: 14px; margin-bottom: 0; }
 .writing-card-book strong { display: block; font: 700 10px/1.5 var(--sans); text-transform: uppercase; letter-spacing: .15em; color: var(--red); margin-bottom: 4px; }
 .writing-card-book cite { font-weight: 700; font-style: normal; }
+.writing-card-cover-link { display: block; }
+.writing-card.writing-card--lead .link-arrow { margin-top: 22px; }
 .writing-card:nth-child(odd):not(.writing-card--featured) { padding-left: 0; }
 .writing-card:nth-child(even):not(.writing-card--lead) { border-right: 0; padding-right: 0; }
 .writing-card:nth-child(even):not(.writing-card--lead)::after { right: 0; }
