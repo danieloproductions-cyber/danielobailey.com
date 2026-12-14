@@ -214,21 +214,18 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-o
 
 .latest-list { display: flex; flex-direction: column; }
 .latest-item {
-  display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: center;
-  padding: 16px 24px; border-bottom: 1px solid var(--rule); flex: 1;
+  display: grid; grid-template-columns: minmax(0, 44%) minmax(0, 1fr); gap: 22px; align-items: center;
+  padding: 24px; border-bottom: 1px solid var(--rule); flex: 1;
 }
 .latest-item:last-child { border-bottom: 0; }
-.latest-item img { width: 112px; aspect-ratio: 3/2; object-fit: cover; border: 1px solid var(--ink); filter: grayscale(1) contrast(1.05); transition: filter .3s; background: var(--rule); }
+.latest-item img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border: 1px solid var(--ink); filter: grayscale(1) contrast(1.05); transition: filter .3s; background: var(--rule); }
 .latest-item:hover img { filter: none; }
-.latest-item h3 { font: 700 20px/1.1 var(--sans); letter-spacing: -.035em; margin: 5px 0 6px; }
+.latest-item h3 { font: 700 26px/1.08 var(--sans); letter-spacing: -.04em; margin: 8px 0 10px; }
 
 .latest-foot {
-  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px 30px;
+  display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 14px 30px;
   border-top: 1px solid var(--ink); padding: 15px 24px 17px;
 }
-.latest-foot p { font: 12px/1.6 var(--sans); max-width: 70ch; }
-.latest-foot p strong { text-transform: uppercase; letter-spacing: .12em; font-size: 10px; color: var(--red); }
-.latest-foot p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
 /* ---------- Selected work ---------- */
 
@@ -255,10 +252,30 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-o
   position: absolute; top: 24px; right: 28px;
   font: italic 17px var(--serif); color: var(--muted);
 }
-.hire-card:nth-child(3n+1), .writing-card:nth-child(3n+2) { padding-left: 0; }
-.hire-card:nth-child(3n), .writing-card:nth-child(3n+1) { border-right: 0; padding-right: 0; }
-.hire-card:nth-child(3n)::after, .writing-card:nth-child(3n+1)::after { right: 0; }
-.writing-card:nth-last-child(-n+3), .hire-card { border-bottom: 0; }
+.hire-card:nth-child(3n+1) { padding-left: 0; }
+.hire-card:nth-child(3n) { border-right: 0; padding-right: 0; }
+.hire-card:nth-child(3n)::after { right: 0; }
+.hire-card { border-bottom: 0; }
+
+/* Selected work: role card, then the lead card with its cover, then two columns */
+.writing-grid { grid-template-columns: 1fr 1fr; }
+.writing-card--lead {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 44px; align-items: center;
+  padding: 34px 0; border-right: 0;
+}
+.writing-card--lead::after { right: 0; top: 34px; }
+.writing-card-cover { width: 100%; border: 1px solid var(--ink); background: var(--paper-2); box-shadow: 10px 10px 0 var(--paper-2); }
+.writing-card-body { display: flex; flex-direction: column; align-items: flex-start; }
+.writing-card.writing-card--lead h3 { font-size: clamp(32px, 3.6vw, 46px); margin-top: 16px; }
+.writing-card--lead p { max-width: 620px; }
+.writing-card .writing-card-book { font: 15px/1.6 var(--sans); border-top: 1px solid var(--ink); padding-top: 14px; margin-bottom: 0; }
+.writing-card-book strong { display: block; font: 700 10px/1.5 var(--sans); text-transform: uppercase; letter-spacing: .15em; color: var(--red); margin-bottom: 4px; }
+.writing-card-book cite { font-weight: 700; font-style: normal; }
+.writing-card:nth-child(odd):not(.writing-card--featured) { padding-left: 0; }
+.writing-card:nth-child(even):not(.writing-card--lead) { border-right: 0; padding-right: 0; }
+.writing-card:nth-child(even):not(.writing-card--lead)::after { right: 0; }
+.writing-card:nth-last-child(-n+2) { border-bottom: 0; }
 
 .writing-card--featured {
   grid-column: 1 / -1;
@@ -382,13 +399,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-o
   .container { width: 92%; }
   .latest-grid { grid-template-columns: 1fr; }
   .latest-feature { border-right: 0; border-bottom: 1px solid var(--ink); }
-  .writing-grid { grid-template-columns: 1fr 1fr; }
-  .writing-card, .writing-card:nth-child(3n+1), .writing-card:nth-child(3n+2) { padding: 25px 22px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
-  .writing-card:nth-child(n)::after { right: 22px; }
-  .writing-card:nth-child(even) { padding-left: 0; }
-  .writing-card:nth-child(odd):not(.writing-card--featured) { border-right: 0; padding-right: 0; }
-  .writing-card:nth-child(odd)::after { right: 0; }
-  .writing-card:nth-last-child(-n+2) { border-bottom: 0; }
+  .writing-card--lead { grid-template-columns: 200px minmax(0, 1fr); gap: 30px; }
   .nav .edition { display: none; }
 }
 
@@ -405,15 +416,17 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-o
   .hero-tagline { font-size: 22px; }
   .hero-photo { justify-self: start; max-width: 100%; }
   .latest-head, .latest-feature, .latest-foot { padding-left: 16px; padding-right: 16px; }
-  .latest-item { grid-template-columns: 88px minmax(0, 1fr); gap: 14px; padding: 14px 16px; }
-  .latest-item img { width: 88px; }
-  .latest-item h3 { font-size: 18px; }
+  .latest-item { grid-template-columns: minmax(0, 40%) minmax(0, 1fr); gap: 14px; padding: 16px; }
+  .latest-item h3 { font-size: 19px; }
   .writing-grid, .hire-grid, .music-grid { grid-template-columns: 1fr; }
   .writing-card, .hire-card, .music-card,
   .writing-card:nth-child(n), .hire-card:nth-child(n), .music-card:nth-child(n) { padding: 25px 0; border-right: 0; border-bottom: 1px solid var(--rule); }
   .writing-card:nth-child(n)::after, .hire-card:nth-child(n)::after { right: 0; }
   .writing-card:last-child, .hire-card:last-child, .music-card:last-child { border-bottom: 0; }
   .writing-card--featured { padding: 24px !important; }
+  .writing-card--lead { grid-template-columns: 1fr; gap: 22px; }
+  .writing-card-cover { width: 200px; }
+  .writing-card--lead::after { top: 25px; }
   .hire-proof { padding: 24px; }
   .contact .container, .footer-inner { grid-template-columns: 1fr; gap: 20px; }
   .contact .container { padding-top: 30px; padding-bottom: 36px; }
