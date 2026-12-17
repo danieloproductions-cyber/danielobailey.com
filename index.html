@@ -119,6 +119,7 @@
       },
       "sameAs": [
         "https://danielbaileyoffical.substack.com/",
+        "https://www.youtube.com/@Danielbaileyofficial",
         "https://www.instagram.com/danielbaileyoffical/",
         "https://soundcloud.com/danielobailey",
         "https://maudlinhouse.net/author/daniel-o-bailey/",
@@ -154,8 +155,12 @@
       "mainEntity": {
         "@id": "https://danielobailey.com/#person"
       },
+      "mentions": [
+        { "@id": "https://danielobailey.com/#the-daniel-show" },
+        { "@id": "https://danielobailey.com/#timothy-ferris-interview" }
+      ],
       "primaryImageOfPage": "https://danielobailey.com/og-image.jpg",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-16",
       "inLanguage": "en-US"
     },
     {
@@ -227,6 +232,34 @@
       "mentions": {
         "@id": "https://danielobailey.com/#person"
       }
+    },
+    {
+      "@type": "CreativeWorkSeries",
+      "@id": "https://danielobailey.com/#the-daniel-show",
+      "name": "The Daniel Show",
+      "url": "https://danielobailey.com/#the-daniel-show",
+      "description": "A video interview series hosted by Daniel Bailey.",
+      "creator": { "@id": "https://danielobailey.com/#person" }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://danielobailey.com/#timothy-ferris-interview",
+      "name": "Timothy Ferris on Hunter S. Thompson, David Bowie & the Voyager Golden Record",
+      "description": "Daniel Bailey asks science writer Timothy Ferris how he would choose the music for the Voyager Golden Record today. Ferris recalls covering David Bowie's Ziggy Stardust tour and Hunter S. Thompson's offer to send him $400.",
+      "url": "https://www.youtube.com/watch?v=ICo6UWevgdE",
+      "embedUrl": "https://www.youtube.com/embed/ICo6UWevgdE",
+      "thumbnailUrl": "https://img.youtube.com/vi/ICo6UWevgdE/maxresdefault.jpg",
+      "uploadDate": "2026-08-22",
+      "duration": "PT1H28M32S",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://danielobailey.com/#the-daniel-show" },
+      "creator": { "@id": "https://danielobailey.com/#person" },
+      "contributor": {
+        "@type": "Person",
+        "name": "Timothy Ferris",
+        "disambiguatingDescription": "Science writer and producer of the Voyager Golden Record.",
+        "url": "https://www.timothyferris.com/"
+      }
     }
   ]
 }
@@ -271,7 +304,7 @@
       <figure class="hero-photo">
         <div class="archive-kicker"><span>Daniel Bailey</span><span>Madisonville, La.</span></div>
         <img src="/img/daniel-o-bailey.webp" srcset="/img/daniel-o-bailey-480.webp 480w, /img/daniel-o-bailey.webp 880w" sizes="(max-width: 700px) 90vw, 500px" alt="Portrait of Daniel Bailey, writer, editor and musician" width="880" height="1100" fetchpriority="high" decoding="async">
-        <figcaption class="caption"><strong>Daniel Bailey.</strong> Writer, editor, and musician. Co-Organizer of <a href="https://gonzofest.net/participant/daniel-obailey/" target="_blank" rel="noopener">GonzoFest 2026</a>.</figcaption>
+        <figcaption class="caption"><strong>Daniel Bailey.</strong> Writer, editor, and musician. Host of <a href="#the-daniel-show">The Daniel Show</a>. Co-Organizer of <a href="https://gonzofest.net/participant/daniel-obailey/" target="_blank" rel="noopener">GonzoFest 2026</a>.</figcaption>
       </figure>
     </div>
   </section>
@@ -375,11 +408,12 @@
             <a href="https://www.amazon.com/My-Life-Wormhole-Memoir-Universe/dp/B0HQV1HPZF" class="link-arrow" target="_blank" rel="noopener">Find the book</a>
           </div>
         </article>
-        <article class="writing-card">
-          <div class="writing-card-tag">Interview Work</div>
-          <h3>Timothy Ferris</h3>
-          <p class="writing-card-pub">Science, literature, and the Voyager Golden Record</p>
-          <p>Interview and editorial material built around science writing, public imagination, the Voyager Golden Record, and the work of making cosmic subjects human.</p>
+        <article class="writing-card" id="the-daniel-show" aria-labelledby="show-label timothy-ferris-interview">
+          <div class="writing-card-tag" id="show-label">The Daniel Show &middot; Episode 1</div>
+          <h3 id="timothy-ferris-interview">Timothy Ferris</h3>
+          <p class="writing-card-pub">Science writer and producer of the Voyager Golden Record</p>
+          <p>I asked Ferris how he&rsquo;d choose the music if he were making the record today. We got around to David Bowie&rsquo;s Ziggy Stardust tour and the time Hunter S. Thompson offered to send him the last $400 he and Sandy had in the bank.</p>
+          <a href="https://www.youtube.com/watch?v=ICo6UWevgdE" class="link-arrow" target="_blank" rel="noopener" aria-label="Watch on YouTube &middot; 1:28:32 &middot; Daniel Bailey interviews Timothy Ferris">Watch on YouTube &middot; 1:28:32</a>
         </article>
         <article class="writing-card">
           <div class="writing-card-tag">In Development</div>
