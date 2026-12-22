@@ -273,6 +273,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-o
 .writing-card-book strong { display: block; font: 700 10px/1.5 var(--sans); text-transform: uppercase; letter-spacing: .15em; color: var(--red); margin-bottom: 4px; }
 .writing-card-book cite { font-weight: 700; font-style: normal; }
 .writing-card-cover-link { display: block; }
+.writing-card-figure { width: 100%; margin: 20px 0 0; }
+.writing-card-figure a { display: block; overflow: hidden; border: 1px solid var(--ink); background: var(--ink); }
+.writing-card-figure img { display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; transition: transform .5s; }
+.writing-card-figure a:hover img { transform: scale(1.02); }
+.writing-card-figure figcaption { font: 10px/1.5 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-top: 8px; }
 .writing-card.writing-card--lead .link-arrow { margin-top: 22px; }
 .writing-card:nth-child(odd):not(.writing-card--featured) { padding-left: 0; }
 .writing-card:nth-child(even):not(.writing-card--lead) { border-right: 0; padding-right: 0; }
