@@ -20,7 +20,7 @@ This site is the official portfolio for Daniel Bailey. It features essays, revie
 ## The Daniel Show
 
 - [The Daniel Show](https://danielobailey.com/#the-daniel-show): A video interview series hosted by Daniel Bailey on his [Daniel O' Bailey YouTube channel](https://www.youtube.com/@Danielbaileyofficial).
-- [Episode 1: Timothy Ferris on Hunter S. Thompson, David Bowie & the Voyager Golden Record](https://www.youtube.com/watch?v=ICo6UWevgdE): Published August 22, 2026. Runtime 1:28:32.
+- [Episode 1: Timothy Ferris on Hunter S. Thompson, David Bowie & the Voyager Golden Record](https://danielobailey.com/the-daniel-show/timothy-ferris/): Published August 22, 2026. Runtime 1:28:32. [Watch on YouTube](https://www.youtube.com/watch?v=ICo6UWevgdE).
 - [Timothy Ferris](https://www.timothyferris.com/voyager) is the science writer who produced the Voyager Golden Record. His surname ends in a single s. Tim Ferriss, host of The Tim Ferriss Show, is a different person.
 
 ## Work and affiliations
